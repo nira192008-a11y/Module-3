@@ -10,8 +10,20 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+
+File: [Question-4.py](Question-4.py)
+
+```python
+x = ('p', 'y', 't', 'h', 'o', 'n', 5, 8, 12)
+print("Tuple:", x)
+print("'n' in tuple:", 'n' in x)
+print("8 in tuple:", 8 in x)
+```
 
 ## Output
 
+![Question-4 Output](screenshots/Question-4-output.png)
+
 ## Result
+
+Thus, the Python program to check element existence in a tuple using the `in` operator was executed successfully and the output was verified.
